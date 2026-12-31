@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 28" width="900" height="28" role="presentation">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#00ff9c" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#00ff9c"/>
+      <stop offset="1" stop-color="#00ff9c" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path d="M0 14H900" stroke="#00ff9c" stroke-opacity="0.25"/>
+  <path d="M0 14H50l8-9 9 18 9-18 8 9H140" fill="none" stroke="#00ff9c" stroke-width="2" stroke-linejoin="round">
+    <animateTransform attributeName="transform" type="translate" from="-140 0" to="900 0" dur="5s" repeatCount="indefinite"/>
+  </path>
+  <rect x="0" y="13" width="180" height="2" fill="url(#g)">
+    <animate attributeName="x" from="-180" to="900" dur="5s" begin="-2.5s" repeatCount="indefinite"/>
+  </rect>
+</svg>

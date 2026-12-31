@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" role="img" aria-label="Animated terminal: whoami, focus areas and highlights">
+  <defs>
+    <clipPath id="c1"><rect x="0" y="62" height="24" width="160"><animate attributeName="width" dur="18s" repeatCount="indefinite" keyTimes="0;0.03;0.065;0.98;1" values="160;160;225;225;160"/></rect></clipPath>
+    <clipPath id="c3"><rect x="0" y="110" height="24" width="160"><animate attributeName="width" dur="18s" repeatCount="indefinite" keyTimes="0;0.14;0.19;0.98;1" values="160;160;285;285;160"/></rect></clipPath>
+    <clipPath id="c8"><rect x="0" y="230" height="24" width="160"><animate attributeName="width" dur="18s" repeatCount="indefinite" keyTimes="0;0.33;0.42;0.98;1" values="160;160;490;490;160"/></rect></clipPath>
+  </defs>
+
+  <rect width="900" height="440" rx="12" fill="#0d1117" stroke="#30363d"/>
+  <path d="M0 12a12 12 0 0 1 12-12h876a12 12 0 0 1 12 12v28H0z" fill="#161b22"/>
+  <circle cx="24" cy="20" r="6" fill="#ff5f56"/>
+  <circle cx="46" cy="20" r="6" fill="#ffbd2e"/>
+  <circle cx="68" cy="20" r="6" fill="#27c93f"/>
+  <text x="450" y="25" text-anchor="middle" font-family="Consolas,'SFMono-Regular','Liberation Mono',Menlo,monospace" font-size="13" fill="#8b949e">uzair@secops: ~</text>
+
+  <g font-family="Consolas,'SFMono-Regular','Liberation Mono',Menlo,monospace" font-size="15" fill="#c9d1d9" xml:space="preserve">
+
+    <g opacity="0" clip-path="url(#c1)">
+      <animate attributeName="opacity" dur="18s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.01;0.98" values="0;1;0"/>
+      <text x="24" y="80"><tspan fill="#00ff9c">uzair@secops</tspan><tspan fill="#58a6ff">:~$</tspan> whoami</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" dur="18s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.085;0.98" values="0;1;0"/>
+      <text x="24" y="104">Syed Uzair Ali | Cyber Security Analyst @ UEB3 Ventures | Karachi, PK</text>
+    </g>
+
+    <g opacity="0" clip-path="url(#c3)">
+      <animate attributeName="opacity" dur="18s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.12;0.98" values="0;1;0"/>
+      <text x="24" y="128"><tspan fill="#00ff9c">uzair@secops</tspan><tspan fill="#58a6ff">:~$</tspan> cat focus.txt</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" dur="18s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.21;0.98" values="0;1;0"/>
+      <text x="24" y="152"><tspan fill="#00ff9c">[+]</tspan> Penetration testing ... web, API and Android</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" dur="18s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.23;0.98" values="0;1;0"/>
+      <text x="24" y="176"><tspan fill="#00ff9c">[+]</tspan> DevSecOps ............. CI/CD security gates, policy-as-code</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" dur="18s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.25;0.98" values="0;1;0"/>
+      <text x="24" y="200"><tspan fill="#00ff9c">[+]</tspan> Cloud security ........ AWS, Kubernetes, Zero-Trust</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" dur="18s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.27;0.98" values="0;1;0"/>
+      <text x="24" y="224"><tspan fill="#00ff9c">[+]</tspan> AI for security ....... local LLM tooling, anomaly detection</text>
+    </g>
+
+    <g opacity="0" clip-path="url(#c8)">
+      <animate attributeName="opacity" dur="18s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.31;0.98" values="0;1;0"/>
+      <text x="24" y="248"><tspan fill="#00ff9c">uzair@secops</tspan><tspan fill="#58a6ff">:~$</tspan> ./recon.sh --target uzair --mode full</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" dur="18s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.44;0.98" values="0;1;0"/>
+      <text x="24" y="272" fill="#8b949e">[*] enumerating highlights ...</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" dur="18s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.49;0.98" values="0;1;0"/>
+      <text x="24" y="296"><tspan fill="#ffbd2e">[!]</tspan> TryHackMe ............. top 1% worldwide</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" dur="18s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.52;0.98" values="0;1;0"/>
+      <text x="24" y="320"><tspan fill="#ffbd2e">[!]</tspan> VAPT .................. 7 valid findings (2 High, 5 Medium)</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" dur="18s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.55;0.98" values="0;1;0"/>
+      <text x="24" y="344"><tspan fill="#ffbd2e">[!]</tspan> Research .............. IEEE-format paper on microservice security</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" dur="18s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.60;0.98" values="0;1;0"/>
+      <text x="24" y="368" fill="#00ff9c">[OK] scan complete - 0 excuses found</text>
+    </g>
+
+    <g opacity="0">
+      <animate attributeName="opacity" dur="18s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.64;0.98" values="0;1;0"/>
+      <text x="24" y="404"><tspan fill="#00ff9c">uzair@secops</tspan><tspan fill="#58a6ff">:~$</tspan></text>
+      <rect x="166" y="390" width="9" height="18" fill="#00ff9c">
+        <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+  </g>
+</svg>
