@@ -34,7 +34,7 @@ I work across the offensive and defensive side: penetration testing, CI/CD appli
 
 - Building [**ProofForge AI**](https://github.com/Uzair4264/ProofForge-AI), a local-first assistant for evidence-backed bug bounty reports
 - Built **Zentrion**, an AI-assisted Zero-Trust orchestrator for Kubernetes, with an IEEE-format paper
-- **Top 1%** on TryHackMe
+- **Top 1%** on TryHackMe, and **top 8%** at Huntress CTF (267th of 3,448 teams)
 - Interested in the intersection of **AI and cyber security**
 
 <br clear="right" />
@@ -119,7 +119,8 @@ A local-first AI assistant that turns captured evidence into verifiable bug boun
 
 - **6-stage pipeline** where a local LLM only handles narrow language tasks and deterministic code owns every rule-based decision
 - **Claim-to-evidence graph** that flags orphan claims and over-reach before submission; severity is computed with CVSS v3.1 and capped at what the evidence shows
-- **7 vulnerability classes** as code-free templates (XSS, SSRF, IDOR, CSRF, SQLi, info disclosure, open redirect), with a hash-chained audit log
+- **10 vulnerability classes** as code-free YAML templates, from XSS, SSRF, IDOR and SQLi to broken access control, account takeover and RCE
+- **100% local**: no cloud, no telemetry, runs on an 8 GB laptop, with a tamper-evident hash-chained audit log
 
 `Python` `Ollama` `Qwen-2.5` `Pydantic` `Typer` `CVSS v3.1`
 
@@ -143,13 +144,22 @@ Final year project at FAST-NUCES, built in a team of three.
 
 `Kubernetes` `Istio` `NestJS` `Next.js` `PostgreSQL` `XGBoost` `FastAPI` `Ollama`
 
+### [Secure Flask API on AWS](https://github.com/Uzair4264/DevSecOps-) - DevSecOps attack and detection lab
+
+A Flask REST API deployed on AWS as a full security lab: attack it, detect it, analyse it.
+
+- **Terraform** modules for VPC, ALB, Auto Scaling EC2, WAF, CloudWatch, SNS and S3
+- **AWS WAF** managed rules, IP allow/block lists and rate limiting, with CloudWatch alarms and SNS alerts on suspicious traffic
+- **Simulated attacks** (error flooding, deserialization bugs, SQL injection) with ALB and WAF logs queried in Athena
+
+`Terraform` `AWS WAF` `CloudWatch` `Athena` `Flask` `Docker`
+
 <details>
 <summary><b>More tools and scripts</b></summary>
 <br />
 
 | Project | What it does | Stack |
 | :-- | :-- | :-- |
-| [**DevSecOps-**](https://github.com/Uzair4264/DevSecOps-) | Infrastructure-as-code security, open for contribution | HCL |
 | [**Cloud-assessment**](https://github.com/Uzair4264/Cloud-assessment) | Cloud security assessment | TypeScript |
 | [**Security-Hygiene-tool**](https://github.com/Uzair4264/Security-Hygiene-tool) | Checks and tracks security hygiene | TypeScript |
 | [**Web-Vulnerability-scanner**](https://github.com/Uzair4264/Web-Vulnerability-scanner) | Scans web applications for common vulnerabilities | Python |
@@ -158,6 +168,15 @@ Final year project at FAST-NUCES, built in a team of three.
 | [**File_encryption_script**](https://github.com/Uzair4264/File_encryption_script) | Encrypts and decrypts files | Python |
 
 </details>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+## `> cat ctf.txt`
+
+| CTF | Result |
+| :-- | :-- |
+| **Huntress CTF** (one month, international) | **267th of 3,448 teams** with team R4NSMW4R3, solving 46 of 71 challenges |
+| **CyberSpace CTF** (international) | 338th of 890 teams, our first CTF |
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
